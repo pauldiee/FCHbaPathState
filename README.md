@@ -8,6 +8,14 @@ PowerShell script that audits Fibre Channel HBA path states across your entire V
 
 ---
 
+## Step-by-step guide
+
+Background on where this audit fits:
+
+- [Prerequisites, VMFS on Fibre Channel](https://vcf-planning.hollebollevsan.nl/docs/prerequisites/#vmfs-on-fibre-channel-only-if-in-scope) in the VCF 9 deployment guide on vcf-planning.hollebollevsan.nl: what VCF 9 needs from FC storage before you build on it.
+
+---
+
 ## What it does
 
 Connects to a vCenter Server and checks the **Active**, **Dead**, and **Standby** path counts for every Fibre Channel HBA on every connected ESXi host. Results are grouped by cluster with a color-coded console table and optional CSV and HTML exports.
